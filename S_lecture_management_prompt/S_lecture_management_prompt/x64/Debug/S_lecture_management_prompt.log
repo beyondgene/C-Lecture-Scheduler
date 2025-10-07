@@ -1,0 +1,12 @@
+﻿  S_main_prompt.cpp
+C:\Users\이영진\Desktop\Gene\건국대\2학년 2학기\전공기초프로젝트2\src\S_lecture_management_prompt\S_lecture_management_prompt\S_main_prompt.cpp(132,49): warning C4267: '인수': 'size_t'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+S_main_prompt.obj : error LNK2005: "void __cdecl S_add_lecture_prompt(void)" (?S_add_lecture_prompt@@YAXXZ)이(가) S_add_lecture_prompt.obj에 이미 정의되어 있습니다.
+S_main_prompt.obj : error LNK2005: "void __cdecl S_lecture_management_prompt(void)" (?S_lecture_management_prompt@@YAXXZ)이(가) S_lecture_management_prompt.obj에 이미 정의되어 있습니다.
+S_main_prompt.obj : error LNK2005: "bool __cdecl is_addable(void)" (?is_addable@@YA_NXZ)이(가) S_add_lecture_prompt.obj에 이미 정의되어 있습니다.
+S_add_lecture_prompt.obj : error LNK2001: 확인할 수 없는 외부 기호 "class std::vector<class Lecture,class std::allocator<class Lecture> > temp" (?temp@@3V?$vector@VLecture@@V?$allocator@VLecture@@@std@@@std@@A)
+S_delete_lecture_prompt.obj : error LNK2001: 확인할 수 없는 외부 기호 "class std::vector<class Lecture,class std::allocator<class Lecture> > temp" (?temp@@3V?$vector@VLecture@@V?$allocator@VLecture@@@std@@@std@@A)
+S_main_prompt.obj : error LNK2001: 확인할 수 없는 외부 기호 "class std::vector<class Lecture,class std::allocator<class Lecture> > temp" (?temp@@3V?$vector@VLecture@@V?$allocator@VLecture@@@std@@@std@@A)
+S_add_lecture_prompt.obj : error LNK2001: 확인할 수 없는 외부 기호 "int selectedLectureIndex" (?selectedLectureIndex@@3HA)
+S_main_prompt.obj : error LNK2001: 확인할 수 없는 외부 기호 "int selectedLectureIndex" (?selectedLectureIndex@@3HA)
+utils.obj : error LNK2001: 확인할 수 없는 외부 기호 "class std::vector<class Lecture,class std::allocator<class Lecture> > all_classes_list" (?all_classes_list@@3V?$vector@VLecture@@V?$allocator@VLecture@@@std@@@std@@A)
+C:\Users\이영진\Desktop\Gene\건국대\2학년 2학기\전공기초프로젝트2\src\S_lecture_management_prompt\x64\Debug\S_lecture_management_prompt.exe : fatal error LNK1120: 3개의 확인할 수 없는 외부 참조입니다.

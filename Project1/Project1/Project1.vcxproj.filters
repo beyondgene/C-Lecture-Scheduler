@@ -1,0 +1,128 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="소스 파일">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="헤더 파일">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="리소스 파일">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\..\..\..\..\..\..\AppData\Local\Temp\BNZ.6548ee478679f019\A_add_lecture_prompts.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\..\..\..\..\AppData\Local\Temp\BNZ.6548ee55867a24e5\A_delete_lecture_prompts.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\..\..\..\..\AppData\Local\Temp\BNZ.6548ee55867a24e5\A_lecture_management_prompts.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\..\..\..\..\AppData\Local\Temp\BNZ.6548ee55867a24e5\file_integrity.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\..\..\..\..\AppData\Local\Temp\BNZ.6548ee55867a24e5\main.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\..\..\..\..\AppData\Local\Temp\BNZ.6548ee55867a24e5\menu_prompts.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\..\..\..\..\AppData\Local\Temp\BNZ.6548ee55867a24e5\S_add_lecture_prompts.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\..\..\..\..\AppData\Local\Temp\BNZ.6548ee55867a24e5\S_add_timetable_prompts.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\..\..\..\..\AppData\Local\Temp\BNZ.6548ee55867a24e5\S_delete_lecture_prompts.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\..\..\..\..\AppData\Local\Temp\BNZ.6548ee55867a24e5\S_delete_timetable_prompts.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\..\..\..\..\AppData\Local\Temp\BNZ.6548ee55867a24e5\S_lecture_management_prompts.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\..\..\..\..\AppData\Local\Temp\BNZ.6548ee55867a24e5\S_main_prompts.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\..\..\..\..\AppData\Local\Temp\BNZ.6548ee55867a24e5\S_select_main_timetable_prompts.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\..\..\..\..\AppData\Local\Temp\BNZ.6548ee55867a24e5\S_timetable_management_prompts.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\..\..\..\..\AppData\Local\Temp\BNZ.6548ee55867a24e5\utils.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\..\..\..\..\..\..\AppData\Local\Temp\BNZ.6548ee63867a5c70\A_add_lecture_prompts.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\..\..\..\..\AppData\Local\Temp\BNZ.6548ee63867a5c70\A_delete_lecture_prompts.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\..\..\..\..\AppData\Local\Temp\BNZ.6548ee63867a5c70\A_lecture_management_prompts.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\..\..\..\..\AppData\Local\Temp\BNZ.6548ee63867a5c70\file_integrity.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\..\..\..\..\AppData\Local\Temp\BNZ.6548ee63867a5c70\main.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\..\..\..\..\AppData\Local\Temp\BNZ.6548ee63867a5c70\menu_prompts.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\..\..\..\..\AppData\Local\Temp\BNZ.6548ee63867a5c70\S_add_lecture_prompts.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\..\..\..\..\AppData\Local\Temp\BNZ.6548ee63867a5c70\S_add_timetable_prompts.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\..\..\..\..\AppData\Local\Temp\BNZ.6548ee63867a5c70\S_delete_lecture_prompts.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\..\..\..\..\AppData\Local\Temp\BNZ.6548ee63867a5c70\S_delete_timetable_prompts.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\..\..\..\..\AppData\Local\Temp\BNZ.6548ee63867a5c70\S_lecture_management_prompts.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\..\..\..\..\AppData\Local\Temp\BNZ.6548ee63867a5c70\S_main_prompts.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\..\..\..\..\AppData\Local\Temp\BNZ.6548ee63867a5c70\S_select_main_timetable_prompts.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\..\..\..\..\AppData\Local\Temp\BNZ.6548ee63867a5c70\S_timetable_management_prompts.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\..\..\..\..\AppData\Local\Temp\BNZ.6548ee63867a5c70\types.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\..\..\..\..\AppData\Local\Temp\BNZ.6548ee63867a5c70\utils.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="..\..\..\..\..\..\..\..\AppData\Local\Temp\BNZ.6548ee7b867ab8b9\allclasses.txt">
+      <Filter>리소스 파일</Filter>
+    </Text>
+    <Text Include="..\..\..\..\..\..\..\..\AppData\Local\Temp\BNZ.6548ee7b867ab8b9\Classroom_list.txt">
+      <Filter>리소스 파일</Filter>
+    </Text>
+    <Text Include="..\..\..\..\..\..\..\..\AppData\Local\Temp\BNZ.6548ee7b867ab8b9\Professor_list.txt">
+      <Filter>리소스 파일</Filter>
+    </Text>
+    <Text Include="..\..\..\..\..\..\..\..\AppData\Local\Temp\BNZ.6548ee7b867ab8b9\timetables.txt">
+      <Filter>리소스 파일</Filter>
+    </Text>
+  </ItemGroup>
+</Project>
